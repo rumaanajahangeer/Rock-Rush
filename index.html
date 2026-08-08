@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Rock Rush</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <!-- Main Game Canvas Container (Landscape 750x450) -->
+        <div class="canvas-container">
+            <canvas id="gameCanvas" width="750" height="450"></canvas>
+        </div>
+
+        <!-- On-Screen Controls for Touch & Mobile Devices -->
+        <div class="mobile-controls" id="mobileControls">
+            <button id="btnLeft" class="control-btn" aria-label="Move Left">◀</button>
+            <button id="btnRight" class="control-btn" aria-label="Move Right">▶</button>
+        </div>
+    </div>
+
+    <!-- Main Game Script -->
+    <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+/* --------------------------------------------------
+   ROCK RUSH - STYLESHEET (LANDSCAPE MODE)
+   -------------------------------------------------- */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0b0f19;
+    color: #ffffff;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 10px;
+}
+
+/* Outer wrapper holding canvas and mobile controls */
+.game-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    max-height: 100vh;
+}
+
+/* Canvas container styling */
+.canvas-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+}
+
+/* Landscape Canvas element styling (750x450 ratio, scales to fit viewport height) */
+#gameCanvas {
+    background-color: #0f172a;
+    border: 2px solid #1e293b;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6), 0 0 25px rgba(59, 130, 246, 0.2);
+    display: block;
+    max-width: 95vw;
+    max-height: 75vh;
+    width: auto;
+    height: auto;
+    aspect-ratio: 750 / 450;
+    object-fit: contain;
+}
+
+/* Mobile on-screen controls styling */
+.mobile-controls {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 750px;
+    gap: 16px;
+    padding: 0 10px;
+}
+
+/* Control buttons for touch screens */
+.control-btn {
+    flex: 1;
+    height: 50px;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    border: 2px solid #3b82f6;
+    border-radius: 12px;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    transition: background 0.15s, transform 0.1s, border-color 0.15s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.control-btn:active {
+    background: #3b82f6;
+    transform: scale(0.96);
+    border-color: #60a5fa;
+}
